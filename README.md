@@ -2,6 +2,8 @@
 
 機体の詳細を確認するための参照用リポジトリです。ここでは設計を変更しません。基板の設計・修正は [KiCAD_Projects](https://github.com/ChikuwaRobo/KiCAD_Projects) で行い、必要に応じて参照用コピーを更新します。
 
+[機構のSTEP（2026A）](STEP/ATLAS_2026A_1226.step)
+
 ## 基板プロジェクト
 
 2026-12-26 のローカル作業ツリーからコピーしました。基準は [3bfe141](https://github.com/ChikuwaRobo/KiCAD_Projects/tree/3bfe141a0a95e9b1ba1b23fd7b5256d96f2f5407) です。基板名のリンクからフォルダを開き、同名の `.kicad_pro` をKiCadで参照してください。
