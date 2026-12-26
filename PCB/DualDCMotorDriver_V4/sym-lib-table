@@ -1,0 +1,4 @@
+(sym_lib_table
+ (lib (name "DualDCMotorDriver_V4")(type "KiCad")(uri "${KIPRJMOD}/DualDCMotorDriver_V4.kicad_sym")(options "")(descr "Project LED driver and RGB LED symbols"))
+ 
+)

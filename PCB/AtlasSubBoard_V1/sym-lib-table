@@ -1,0 +1,3 @@
+(sym_lib_table
+  (lib (name "JLCPCB_C160404")(type "KiCad")(uri "${KIPRJMOD}/libraries/JLCPCB/C160404/JLCPCB_C160404.kicad_sym")(options "")(descr "EasyEDA/LCSC imported component"))
+)

@@ -1,0 +1,4 @@
+(fp_lib_table
+ (lib (name "DualDCMotorDriver_V4")(type "KiCad")(uri "${KIPRJMOD}/DualDCMotorDriver_V4.pretty")(options "")(descr "Project RGB LED footprint"))
+ 
+)
