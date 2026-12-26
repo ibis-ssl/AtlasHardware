@@ -17,8 +17,6 @@
 | [CubieA7Z_Power_V1](PCB/CubieA7Z_Power_V1/) | `Atlas/CubieA7Z_Power_V1/` |
 | [ORION_boost_v4](PCB/ORION_boost_v4/) | `Orion/ORION_boost_v3/` |
 | [MA7x2_enc_V1](PCB/MA7x2_enc_V1/) | `Atlas/MA7x2_enc_V1/` |
-| [A30_wire](PCB/A30_wire/) | `Atlas/A30_wire/` |
-| [MOTOR_MOUNT_BOARD](PCB/MOTOR_MOUNT_BOARD/) | `Atlas/MOTOR_MOUNT_BOARD/` |
 
 電源基板 ORION_boost_v4 はAtlas・Orion共通です。プロジェクト内のライブラリと3Dモデルを同梱しています。外部ライブラリや絶対パスを参照する部品は、環境によって3D表示が欠ける場合があります。
 
